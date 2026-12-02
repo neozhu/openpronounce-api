@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1.7
 # Pin python:3.12-slim to a reviewed immutable digest in release builds.
-FROM python:3.12-slim AS runtime
+FROM python:3.15-slim AS runtime
 
 ARG PREFETCH_MODELS=true
 ARG APP_UID=10001
